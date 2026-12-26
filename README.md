@@ -1,10 +1,4 @@
-
-# TML25_A4_15
-# TML ASSIGNMENT 4 
 # Explainable AI Methods for Deep Learning Models
-**Team:** 15  
-**Members:** Hina Lilaram, Javed Akhtar
-
 ---
 
 ### Overview
